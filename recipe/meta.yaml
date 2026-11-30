@@ -1,6 +1,6 @@
 {% set name = "conan" %}
-{% set version = "2.32.0" %}
-{% set sha256 = "59a033862bc46f99c4e4fd72c2741f44b8742377864ba33b28a698cd7361471e" %}
+{% set version = "2.35.0" %}
+{% set sha256 = "eb983548c58f384ee7c147dcc6b30bc8605c6e522cbc973f23d600568ff6e5be" %}
 
 package:
   name: {{ name|lower }}
