@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.32.0"
+  version: "2.35.0"
 
 package:
   name: conan
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/conan/conan-${{ version }}.tar.gz
-  sha256: 59a033862bc46f99c4e4fd72c2741f44b8742377864ba33b28a698cd7361471e
+  sha256: eb983548c58f384ee7c147dcc6b30bc8605c6e522cbc973f23d600568ff6e5be
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . --no-deps --ignore-installed --no-cache-dir -vvv
   python:
@@ -29,14 +29,15 @@ requirements:
     - python >=${{ python_min }}
     # client requirements
     - requests >=2.25,<3.0.0
-    - urllib3 >=1.26.6,<1.27
+    - urllib3 >=1.26.6,<3.0
     - colorama >=0.4.3,<0.5.0
     - pyyaml >=6.0,<7.0
-    - patch-ng >=1.18.0,<1.19
+    - patch-ng >=1.18.0,<1.20
     - fasteners >=0.15
-    - distro >=1.4.0,<=1.8.0
+    - distro >=1.4.0,<2.0.0
     - jinja2 >=3.0,<4.0.0
     - python-dateutil >=2.8.0,<3
+    - truststore >=0.8,<1.0
     # server requirements
     - bottle >=0.12.8,<0.13
     - pluginbase >=0.5
