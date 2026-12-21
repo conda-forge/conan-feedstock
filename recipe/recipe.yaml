@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.35.0"
+  version: "2.36.0"
 
 package:
   name: conan
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/conan/conan-${{ version }}.tar.gz
-  sha256: eb983548c58f384ee7c147dcc6b30bc8605c6e522cbc973f23d600568ff6e5be
+  sha256: 1edf6405e6e9ec8ae4e8c9433d9a8ec71eec73c381144c58997062c45db4eee0
 
 build:
   number: 0
